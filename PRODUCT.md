@@ -37,11 +37,11 @@ A Grownt conecta conhecimento técnico (engenheiros, cientistas) e tributário p
 
 ## Capabilities and Constraints
 
-- Uma conversão principal em toda a página: "Avaliar potencial de incentivo" → diagnóstico sem custo com especialista.
-- Formulário curto (primeira etapa): Nome, E-mail corporativo, Empresa, Cargo, Regime tributário; Telefone/WhatsApp opcional.
+- Uma conversão principal: "Quero saber quanto minha empresa recupera". Formulário visível no hero e pop-up em todos os outros CTAs.
+- Formulário: Nome, Empresa, CNPJ, E-mail corporativo, Telefone/WhatsApp (todos obrigatórios).
 - Envio do formulário ainda não conectado: fica num ponto único do código para a agência ligar (HubSpot, que o site já usa, RD ou webhook).
-- Linguagem condicionada: "pode reduzir", "avaliar o potencial". Nunca prometer valor ou aprovação antes do diagnóstico. Evitar "cashback no caixa" e "dinheiro de volta" nesta LP.
-- Corpo principal de ~450–600 palavras, 5 FAQs.
+- Linguagem condicionada e médias sempre acompanhadas da nota "não representam garantia de resultado individual".
+- 7 dobras + pop-up, 5 FAQs, conforme a copy do cliente.
 
 ## Brand Commitments
 
@@ -50,14 +50,12 @@ A Grownt conecta conhecimento técnico (engenheiros, cientistas) e tributário p
 
 ## Evidence on Hand
 
-Aprovado pelo cliente para uso nesta LP (números já públicos em grownt.tech):
+Copy definitiva enviada pelo cliente em 02/12/2026 (substitui as restrições anteriores). Números aprovados, sempre com as notas de fonte:
 
-- 17 anos de atuação em inovação; +500 empresas atendidas.
-- 98,2% de índice histórico de aprovação nos pleitos submetidos pela Grownt.
-- Cases: Melhoramentos R$ 39,6 mi (captados com Lei do Bem e Finep); Sabesp R$ 17 mi (benefício fiscal potencial); Loccus R$ 705 mil (no 1º ciclo); IBMP R$ 10 mi+ (benefício fiscal obtido).
-- Certificações ISO/IEC 27001 e ISO 56001 (selos em grownt.tech/assets).
-
-NÃO usar: "remuneração só após aprovação" (não aprovado para esta LP), logos de clientes (sem autorização confirmada), depoimentos (não existem), "R$ 1 a cada R$ 4".
+- Carteira Grownt, ano-base 2024: benefício fiscal médio R$ 1,6 mi por empresa; redução média de 32% na carga de IRPJ e CSLL; R$ 1 a cada R$ 4 investidos em PD&I.
+- 17 anos; +600 empresas atendidas; +R$ 15 bi em investimentos de PD&I mapeados e auditados; 97,5% de aprovação de projetos no MCTI.
+- Panorama da Inovação (estudo autoral Grownt): ~60% do investimento ligado à folha técnica; 1,7% das empresas do Lucro Real usam a Lei do Bem; 12,5% alto / 51% médio conteúdo de inovação; metade investe < R$ 2,3 mi/ano; 70% das equipes em dedicação parcial; 4.252 empresas beneficiárias analisadas.
+- Logos de clientes e bloco setorial: aguardando material (estrutura pronta e oculta).
 
 ## Product Principles
 

@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lei do Bem para empresas com PD&amp;I | Grownt</title>
-  <meta name="description" content="Sua empresa já investe em PD&amp;I? A Lei do Bem pode reduzir o custo desse investimento. A Grownt avalia elegibilidade e potencial de incentivo em um diagnóstico sem custo.">
+  <title>Lei do Bem: recupere parte do investimento em inovação | Grownt</title>
+  <meta name="description" content="Empresas no Lucro Real que desenvolvem produtos, processos, softwares e tecnologias podem reduzir IRPJ e CSLL com a Lei do Bem. A Grownt identifica os projetos elegíveis e acompanha todo o processo.">
   <meta name="theme-color" content="#F15F38">
   <link rel="icon" href="assets/favicon.png" type="image/png">
-  <meta property="og:title" content="Lei do Bem para empresas com PD&amp;I | Grownt">
-  <meta property="og:description" content="Avalie a elegibilidade e o potencial de incentivo da sua empresa em um diagnóstico sem custo.">
+  <meta property="og:title" content="Sua empresa investe em inovação. Parte desse investimento pode voltar para o caixa. | Grownt">
+  <meta property="og:description" content="Descubra quanto sua empresa pode recuperar com os incentivos fiscais da Lei do Bem.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/pdi-equipe.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,7 +19,7 @@
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-  <a class="skip" href="#diagnostico">Ir para o formulário de diagnóstico</a>
+  <a class="skip" href="#diagnostico">Ir para o formulário</a>
 
   <header class="nav-wrap">
     <nav class="nav" aria-label="Principal">
@@ -27,292 +27,376 @@
         <img src="assets/logo-grownt.png" alt="Grownt" width="124" height="38">
       </a>
       <ul class="nav__links">
-        <li><a href="#para-quem">Para quem é</a></li>
-        <li><a href="#como-funciona">Como funciona</a></li>
         <li><a href="#resultados">Resultados</a></li>
+        <li><a href="#como-funciona">Como funciona</a></li>
+        <li><a href="#elegibilidade">Elegibilidade</a></li>
         <li><a href="#duvidas">Dúvidas</a></li>
       </ul>
-      <a class="btn btn--primary btn--sm" href="#diagnostico" data-focus-form>Avaliar potencial</a>
+      <button class="btn btn--primary btn--sm" type="button" data-open-modal>Quanto recupero?</button>
     </nav>
   </header>
 
   <main id="conteudo">
-    <!-- HERO -->
+    <!-- DOBRA 01 · HERO -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero__plate">
         <div class="hero__copy">
-          <h1 id="hero-title" class="hero__title">Sua empresa já investe em PD&amp;I. A Lei do Bem pode reduzir o custo desse investimento.</h1>
-          <p class="hero__lead">A Grownt identifica e documenta os projetos de Pesquisa, Desenvolvimento e Inovação com potencial de enquadramento na Lei do Bem (Lei nº 11.196/2005), com rigor técnico e acompanhamento até a declaração ao MCTI.</p>
-          <ul class="reqs" aria-label="Para quem é">
-            <li>
-              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
-              Lucro Real
-            </li>
-            <li>
-              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.6 18.4A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.4-2.6L14 9.2V3"/><path d="M7.5 15h9"/></svg>
-              Atividades de PD&amp;I
-            </li>
-            <li>
-              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.4-3 8.2-7 9.5-4-1.3-7-5.1-7-9.5V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
-              Regularidade fiscal
-            </li>
-          </ul>
-          <p class="hero__proof"><strong>17 anos</strong> em incentivos à inovação <span aria-hidden="true">·</span> <strong>+500</strong> empresas atendidas</p>
+          <h1 id="hero-title" class="hero__title">Sua empresa investe em inovação. Parte desse investimento pode voltar para o caixa.</h1>
+          <p class="hero__lead">Empresas no Lucro Real que desenvolvem produtos, processos, softwares e tecnologias podem aproveitar os incentivos fiscais da Lei do Bem.</p>
+          <p class="hero__lead hero__lead--2">A Grownt identifica os projetos elegíveis, estrutura a documentação técnica e acompanha todo o processo para transformar investimentos em PD&amp;I em redução de IRPJ e CSLL.</p>
+          <a class="btn btn--light hero__cta" href="#diagnostico" data-focus-form>
+            <span class="btn__label">Quero saber quanto minha empresa recupera</span>
+            <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
         </div>
 
         <div class="formcard" id="diagnostico" tabindex="-1">
           <div class="formcard__inner" data-form-view>
-            <h2 class="formcard__title">Diagnóstico sem custo</h2>
-            <p class="formcard__sub">Avalie a elegibilidade e o potencial de incentivo da sua empresa com um especialista.</p>
-            <form class="form" id="lead-form" novalidate>
+            <h2 class="formcard__title">Descubra quanto sua empresa pode recuperar.</h2>
+            <p class="formcard__sub">Conte um pouco sobre sua empresa. Nossa equipe vai avaliar seu cenário e identificar os caminhos para aproveitar os incentivos da Lei do Bem.</p>
+            <form class="form" data-lead-form="hero" novalidate>
               <div class="form__grid">
-                <div class="field">
-                  <label for="f-nome">Nome</label>
-                  <input id="f-nome" name="nome" type="text" autocomplete="name" required placeholder="Seu nome">
-                  <p class="field__err" id="e-nome" hidden></p>
-                </div>
-                <div class="field">
-                  <label for="f-empresa">Empresa</label>
-                  <input id="f-empresa" name="empresa" type="text" autocomplete="organization" required placeholder="Nome da empresa">
-                  <p class="field__err" id="e-empresa" hidden></p>
-                </div>
                 <div class="field field--full">
-                  <label for="f-email">E-mail corporativo</label>
-                  <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required placeholder="voce@empresa.com.br">
-                  <p class="field__err" id="e-email" hidden></p>
+                  <label for="hero-nome">Nome</label>
+                  <input id="hero-nome" name="nome" type="text" autocomplete="name" required placeholder="Seu nome">
+                  <p class="field__err" data-err="nome" hidden></p>
                 </div>
                 <div class="field">
-                  <label for="f-cargo">Cargo</label>
-                  <input id="f-cargo" name="cargo" type="text" autocomplete="organization-title" required placeholder="Seu cargo">
-                  <p class="field__err" id="e-cargo" hidden></p>
+                  <label for="hero-empresa">Empresa</label>
+                  <input id="hero-empresa" name="empresa" type="text" autocomplete="organization" required placeholder="Nome da empresa">
+                  <p class="field__err" data-err="empresa" hidden></p>
                 </div>
                 <div class="field">
-                  <label for="f-regime">Regime tributário</label>
-                  <div class="select">
-                    <select id="f-regime" name="regime" required>
-                      <option value="" disabled selected>Selecione</option>
-                      <option>Lucro Real</option>
-                      <option>Lucro Presumido</option>
-                      <option>Simples Nacional</option>
-                      <option>Não sei informar</option>
-                    </select>
-                    <svg class="select__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-                  </div>
-                  <p class="field__err" id="e-regime" hidden></p>
+                  <label for="hero-cnpj">CNPJ</label>
+                  <input id="hero-cnpj" name="cnpj" type="text" inputmode="numeric" autocomplete="off" required placeholder="00.000.000/0000-00">
+                  <p class="field__err" data-err="cnpj" hidden></p>
                 </div>
-                <div class="field field--full">
-                  <label for="f-tel">Telefone <span class="opt">(opcional)</span></label>
-                  <input id="f-tel" name="telefone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(00) 00000-0000">
+                <div class="field">
+                  <label for="hero-email">E-mail corporativo</label>
+                  <input id="hero-email" name="email" type="email" autocomplete="email" inputmode="email" required placeholder="voce@empresa.com.br">
+                  <p class="field__err" data-err="email" hidden></p>
+                </div>
+                <div class="field">
+                  <label for="hero-tel">Telefone / WhatsApp</label>
+                  <input id="hero-tel" name="telefone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="(00) 00000-0000">
+                  <p class="field__err" data-err="telefone" hidden></p>
                 </div>
               </div>
-              <p class="form__note" id="regime-note" hidden>A Lei do Bem é exclusiva do Lucro Real. Envie mesmo assim: o especialista indica outras oportunidades da Grownt para o seu regime.</p>
-              <!-- campos ocultos de origem (preenchidos pelo script) -->
-              <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_term"><input type="hidden" name="utm_content"><input type="hidden" name="gclid"><input type="hidden" name="pagina">
               <div class="hp" aria-hidden="true"><label>Não preencha <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
               <button class="btn btn--primary btn--block" type="submit">
-                <span class="btn__label">Avaliar potencial de incentivo</span>
+                <span class="btn__label">Quero saber quanto minha empresa recupera</span>
                 <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
               </button>
-              <p class="form__micro">Um especialista da Grownt entra em contato para agendar o diagnóstico. Ao enviar, você concorda com a <a href="https://grownt.tech/politica-de-privacidade" target="_blank" rel="noopener">Política de Privacidade</a>.</p>
+              <p class="form__micro">Para empresas no Lucro Real que realizam atividades de Pesquisa, Desenvolvimento e Inovação e atendem aos requisitos legais. Ao enviar, você concorda com a <a href="https://grownt.tech/politica-de-privacidade" target="_blank" rel="noopener">Política de Privacidade</a>.</p>
               <p class="form__status" role="alert" hidden></p>
             </form>
           </div>
           <div class="formcard__done" data-form-done hidden>
             <svg class="mark mark--done" viewBox="0 0 100 100" aria-hidden="true"><path class="mark__ring" d="M58.3 19.8A35 35 0 1 1 16.1 51"/><circle cx="27" cy="27" r="8"/><circle cx="44" cy="14" r="8"/></svg>
             <h2 class="formcard__title" tabindex="-1">Recebemos seus dados</h2>
-            <p class="formcard__sub">Um especialista da Grownt vai entrar em contato pelo e-mail informado para agendar o diagnóstico sem custo.</p>
-            <p class="formcard__sub">Enquanto isso, conheça os <a href="https://grownt.tech/cases-de-sucesso" target="_blank" rel="noopener">cases de sucesso</a> da Grownt.</p>
+            <p class="formcard__sub">Um especialista da Grownt vai entrar em contato para avaliar o cenário da sua empresa.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- RECONHECIMENTO: DOIS LEITORES -->
-    <section class="sec readers" id="para-quem" aria-labelledby="readers-title">
+    <!-- DOBRA 02 · OPORTUNIDADE FINANCEIRA -->
+    <section class="sec money" id="resultados" aria-labelledby="money-title">
       <div class="wrap">
-        <div class="readers__head">
-          <h2 id="readers-title" class="h2">O que sua equipe desenvolve pode ter potencial de incentivo fiscal.</h2>
-          <p class="lead">A Lei do Bem não se limita a grandes laboratórios. Veja a resposta para a sua área:</p>
+        <div class="split">
+          <h2 id="money-title" class="h2">Sua inovação já gera valor. Ela também pode gerar economia tributária.</h2>
+          <div class="split__body">
+            <p class="lead">Empresas que desenvolvem ou aprimoram produtos, processos e tecnologias investem recursos importantes em pesquisa e desenvolvimento.</p>
+            <p class="lead">Com a Lei do Bem, parte desses investimentos pode ser aproveitada como incentivo fiscal, reduzindo o custo da inovação.</p>
+          </div>
         </div>
 
-        <div class="seg" role="tablist" aria-label="Escolha sua área">
-          <span class="seg__thumb" aria-hidden="true"></span>
-          <button class="seg__btn" role="tab" id="tab-pdi" aria-controls="panel-pdi" aria-selected="true">Sou de PD&amp;I</button>
-          <button class="seg__btn" role="tab" id="tab-fiscal" aria-controls="panel-fiscal" aria-selected="false" tabindex="-1">Sou do Fiscal ou Financeiro</button>
+        <div class="stats-card">
+          <p class="stats-card__kicker">Resultados observados na carteira de empresas assessoradas pela Grownt</p>
+          <ul class="stats">
+            <li class="stat">
+              <span class="stat__v">R$ 1,6 <small>milhão</small></span>
+              <span class="stat__d">Benefício fiscal médio por empresa.</span>
+            </li>
+            <li class="stat">
+              <span class="stat__v">32%</span>
+              <span class="stat__d">Redução média da carga de IRPJ e CSLL.</span>
+            </li>
+            <li class="stat">
+              <span class="stat__v">R$ 1 <small>a cada</small> R$ 4</span>
+              <span class="stat__d">Em média, a cada R$ 4 investidos em PD&amp;I, R$ 1 retorna em redução de IRPJ e CSLL.</span>
+            </li>
+          </ul>
+          <p class="note">Resultados da carteira de empresas assessoradas pela Grownt, ano-base 2024. Médias históricas, não representam garantia de resultado individual.</p>
         </div>
 
-        <div class="panels">
-          <article class="panel is-active" role="tabpanel" id="panel-pdi" aria-labelledby="tab-pdi" tabindex="0">
-            <figure class="panel__media">
-              <img src="assets/pdi-equipe.webp" alt="Equipe de desenvolvimento trabalhando em notebooks, vista de cima" width="1400" height="934" loading="lazy">
-            </figure>
-            <div class="panel__body">
-              <h3 class="h3">Quais projetos contam?</h3>
-              <ul class="points">
-                <li>
-                  <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
-                  <div><strong>Produtos e processos</strong><span>Desenvolvimento ou aprimoramento tecnológico de produtos e processos.</span></div>
-                </li>
-                <li>
-                  <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l-5 4 5 4M16 8l5 4-5 4M14 4l-4 16"/></svg>
-                  <div><strong>Sistemas e software</strong><span>Criação de sistemas e softwares com incertezas técnicas relevantes.</span></div>
-                </li>
-                <li>
-                  <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.6 18.4A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.4-2.6L14 9.2V3"/><path d="M7.5 15h9"/></svg>
-                  <div><strong>Protótipos e testes</strong><span>Experimentações para validar soluções tecnológicas.</span></div>
-                </li>
-              </ul>
-              <p class="panel__note">Sua equipe valida as atividades. A Grownt organiza a comprovação técnica.</p>
-            </div>
-          </article>
-
-          <article class="panel" role="tabpanel" id="panel-fiscal" aria-labelledby="tab-fiscal" tabindex="0" hidden>
-            <figure class="panel__media">
-              <img src="assets/fiscal-analise.webp" alt="Profissional analisando indicadores financeiros no notebook" width="1400" height="933" loading="lazy">
-            </figure>
-            <div class="panel__body">
-              <h3 class="h3">Qual é o impacto, e com que segurança?</h3>
-              <ul class="points">
-                <li>
-                  <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5L5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg>
-                  <div><strong>Exclusão adicional de 60% a 80%</strong><span>dos dispêndios com PD&amp;I na base de cálculo do IRPJ e da CSLL.</span></div>
-                </li>
-                <li>
-                  <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
-                  <div><strong>Sem aprovação prévia</strong><span>Os dispêndios do ano são declarados no FORMP&amp;D ao MCTI até 31 de julho do ano seguinte.</span></div>
-                </li>
-                <li>
-                  <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
-                  <div><strong>Rastreabilidade</strong><span>Pessoas, horas, dispêndios e evidências técnicas documentados para eventuais questionamentos.</span></div>
-                </li>
-              </ul>
-              <p class="panel__note">O aproveitamento depende do lucro fiscal e da regularidade de cada exercício.</p>
-            </div>
-          </article>
+        <div class="bridge">
+          <p class="bridge__t">A diferença está em identificar corretamente os projetos, comprovar os investimentos e estruturar a documentação exigida.</p>
+          <button class="btn btn--primary" type="button" data-open-modal>
+            <span class="btn__label">Quero saber quanto minha empresa recupera</span>
+            <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
         </div>
-        <p class="fine">O enquadramento depende da natureza da atividade, do risco tecnológico e da comprovação dos dispêndios.</p>
       </div>
     </section>
 
-    <!-- COMO FUNCIONA -->
+    <!-- DOBRA 03 · RECONHECIMENTO DAS ATIVIDADES -->
+    <section class="sec acts" id="atividades" aria-labelledby="acts-title">
+      <div class="wrap">
+        <div class="split">
+          <h2 id="acts-title" class="h2">Sua empresa pode estar investindo em inovação todos os dias sem reconhecer isso.</h2>
+          <div class="split__body">
+            <p class="lead">Nem toda inovação começa em um laboratório. Muitas vezes, ela acontece dentro da própria operação.</p>
+          </div>
+        </div>
+
+        <div class="acts__grid">
+          <figure class="acts__media">
+            <img src="assets/pdi-equipe.webp" alt="Equipe de desenvolvimento trabalhando em notebooks, vista de cima" width="1400" height="934" loading="lazy">
+          </figure>
+          <ul class="acts__list">
+            <li class="act">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
+              <div>
+                <h3 class="act__t">O produto que você reformulou para atender à especificação de um cliente.</h3>
+                <p>Mudanças de composição, materiais, funcionalidades e características técnicas para superar desafios de desenvolvimento.</p>
+              </div>
+            </li>
+            <li class="act">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+              <div>
+                <h3 class="act__t">A linha de produção que você reconfigurou para ganhar produtividade.</h3>
+                <p>Testes, adaptações e melhorias de processos para resolver problemas técnicos e aumentar a eficiência operacional.</p>
+              </div>
+            </li>
+            <li class="act">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l-5 4 5 4M16 8l5 4-5 4M14 4l-4 16"/></svg>
+              <div>
+                <h3 class="act__t">O software que sua equipe desenvolveu para resolver um problema que as soluções existentes não atendiam.</h3>
+                <p>Desenvolvimento de sistemas, novas funcionalidades e soluções tecnológicas que envolvem desafios técnicos.</p>
+              </div>
+            </li>
+            <li class="act">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.6 18.4A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.4-2.6L14 9.2V3"/><path d="M7.5 15h9"/></svg>
+              <div>
+                <h3 class="act__t">O protótipo que precisou de várias tentativas até funcionar.</h3>
+                <p>Experimentações, ensaios, validações e testes para desenvolver ou aprimorar produtos e processos.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="people">
+          <div class="people__n" aria-hidden="true">60%</div>
+          <div class="people__body">
+            <h3 class="h3">Inovação também está nas pessoas que fazem tudo isso acontecer.</h3>
+            <p>Na carteira analisada pela Grownt, aproximadamente <strong>60% do investimento que gera benefício fiscal</strong> está relacionado à folha de pagamento de engenheiros, pesquisadores e profissionais técnicos.</p>
+          </div>
+        </div>
+
+        <!-- BLOCO SETORIAL DINÂMICO: fica oculto até os textos de cada segmento chegarem.
+             Para ativar: preencha os textos abaixo e remova o atributo "hidden" da <div class="sector">.
+             O segmento exibido vem do link da campanha: ?segmento=industria | tecnologia | comercio | servicos
+             (também lê utm_content com esses mesmos valores). Sem parâmetro, mostra "industria". -->
+        <div class="sector" data-sector hidden>
+          <div class="sector__item" data-segment="industria"><h3 class="h3">Indústria</h3><p>[Texto do segmento Indústria]</p></div>
+          <div class="sector__item" data-segment="tecnologia" hidden><h3 class="h3">Tecnologia</h3><p>[Texto do segmento Tecnologia]</p></div>
+          <div class="sector__item" data-segment="comercio" hidden><h3 class="h3">Comércio</h3><p>[Texto do segmento Comércio]</p></div>
+          <div class="sector__item" data-segment="servicos" hidden><h3 class="h3">Serviços</h3><p>[Texto do segmento Serviços]</p></div>
+        </div>
+
+        <div class="bridge">
+          <p class="bridge__t">Sua empresa não precisa criar algo inédito no mercado. Precisa desenvolver atividades que atendam aos critérios de inovação previstos na legislação.</p>
+          <button class="btn btn--primary" type="button" data-open-modal>
+            <span class="btn__label">Quero saber quanto minha empresa recupera</span>
+            <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOBRA 04 · AUTORIDADE E DIFERENCIAL -->
+    <section class="sec proof" id="autoridade" aria-labelledby="proof-title">
+      <div class="proof__plate">
+        <svg class="mark mark--proof" viewBox="0 0 100 100" aria-hidden="true"><path class="mark__ring" d="M58.3 19.8A35 35 0 1 1 16.1 51"/><circle cx="27" cy="27" r="8"/><circle cx="44" cy="14" r="8"/></svg>
+        <div class="proof__inner">
+          <h2 id="proof-title" class="h2 h2--light">17 anos de experiência transformando investimentos em inovação em resultados fiscais.</h2>
+          <div class="proof__text">
+            <p>Aproveitar a Lei do Bem exige conhecimento técnico, domínio tributário e capacidade de comprovar cada projeto.</p>
+            <p>Há 17 anos, a Grownt atua com incentivos à inovação, ajudando empresas a identificar projetos, estruturar documentação e aproveitar os benefícios previstos na legislação.</p>
+          </div>
+
+          <p class="proof__kicker">Números que comprovam nossa experiência.</p>
+          <ul class="cases" aria-label="Indicadores da Grownt">
+            <li class="case">
+              <span class="case__v">+600</span>
+              <span class="case__d">empresas atendidas</span>
+            </li>
+            <li class="case">
+              <span class="case__v">+R$ 15 bi</span>
+              <span class="case__d">em investimentos de clientes convertidos em incentivo fiscal<sup>1</sup></span>
+            </li>
+            <li class="case">
+              <span class="case__v">97,5%</span>
+              <span class="case__d">de aprovação de projetos no MCTI<sup>2</sup></span>
+            </li>
+          </ul>
+          <div class="proof__notes">
+            <p><sup>1</sup> O indicador de R$ 15 bilhões refere-se ao volume de investimentos em PD&amp;I mapeados e auditados pela Grownt, não ao valor de benefício fiscal entregue.</p>
+            <p><sup>2</sup> Resultado histórico da carteira Grownt. Não representa garantia de aprovação de novos projetos.</p>
+            <p>Fonte dos indicadores do Panorama: Panorama da Inovação, estudo autoral da Grownt.</p>
+          </div>
+
+          <!-- LOGOS DE CLIENTES: oculto até os logotipos chegarem.
+               Para ativar: troque cada <li> por <li><img src="assets/logos/nome.png" alt="Nome do cliente"></li>
+               e remova o atributo "hidden" da <div class="logos">. -->
+          <div class="logos" hidden>
+            <p class="proof__kicker">Empresas que confiam na Grownt:</p>
+            <ul class="logos__row">
+              <li>[logo]</li><li>[logo]</li><li>[logo]</li><li>[logo]</li><li>[logo]</li><li>[logo]</li>
+            </ul>
+          </div>
+
+          <div class="proof__foot">
+            <p class="proof__close">Mais do que identificar oportunidades, nosso trabalho é construir a documentação que sustenta cada projeto e acompanhar sua empresa ao longo de todo o processo.</p>
+            <button class="btn btn--light" type="button" data-open-modal>
+              <span class="btn__label">Quero saber quanto minha empresa recupera</span>
+              <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOBRA 05 · PROCESSO GROWNT -->
     <section class="sec process" id="como-funciona" aria-labelledby="process-title">
       <div class="wrap process__grid">
         <div class="process__intro">
-          <h2 id="process-title" class="h2">Inovar é parte do trabalho da sua equipe. Comprovar o investimento é parte do nosso.</h2>
-          <p class="lead">Engenheiros, cientistas e especialistas tributários da Grownt trabalham juntos para identificar oportunidades, organizar evidências e acompanhar as exigências da Lei do Bem, sem desviar sua equipe do desenvolvimento.</p>
+          <h2 id="process-title" class="h2">Sua equipe desenvolve. A Grownt estrutura e acompanha todo o processo.</h2>
+          <p class="lead">Nossa consultoria assume o trabalho técnico e documental para que sua empresa aproveite os incentivos da Lei do Bem sem perder o foco na operação.</p>
         </div>
         <figure class="process__media">
           <img src="assets/grownt-time.webp" alt="Equipe revisando materiais juntos sobre uma mesa de trabalho" width="1400" height="933" loading="lazy">
         </figure>
         <ol class="steps">
           <li class="step">
-            <span class="step__n" aria-hidden="true">1</span>
-            <h3 class="step__t">Diagnóstico</h3>
-            <p>Avaliamos o perfil fiscal e os projetos com potencial.</p>
+            <span class="step__n" aria-hidden="true">01</span>
+            <h3 class="step__t">Diagnóstico e mapeamento</h3>
+            <p>Analisamos o enquadramento fiscal da empresa, identificamos projetos de PD&amp;I e mapeamos os investimentos realizados.</p>
           </li>
           <li class="step">
-            <span class="step__n" aria-hidden="true">2</span>
-            <h3 class="step__t">Mapeamento e documentação</h3>
-            <p>Organizamos atividades, pessoas, dispêndios e evidências técnicas.</p>
+            <span class="step__n" aria-hidden="true">02</span>
+            <h3 class="step__t">Estruturação e documentação técnica</h3>
+            <p>Organizamos informações, investimentos, horas de trabalho e evidências necessárias para fundamentar cada projeto.</p>
           </li>
           <li class="step">
-            <span class="step__n" aria-hidden="true">3</span>
-            <h3 class="step__t">Acompanhamento</h3>
-            <p>Preparamos o FORMP&amp;D e apoiamos as obrigações de reporte, conforme a legislação.</p>
+            <span class="step__n" aria-hidden="true">03</span>
+            <h3 class="step__t">Submissão e acompanhamento</h3>
+            <p>Estruturamos e apoiamos a submissão das informações ao MCTI, acompanhando as etapas e obrigações relacionadas ao incentivo.</p>
           </li>
         </ol>
-      </div>
-    </section>
-
-    <!-- PROVA -->
-    <section class="sec proof" id="resultados" aria-labelledby="proof-title">
-      <div class="proof__plate">
-        <svg class="mark mark--proof" viewBox="0 0 100 100" aria-hidden="true"><path class="mark__ring" d="M58.3 19.8A35 35 0 1 1 16.1 51"/><circle cx="27" cy="27" r="8"/><circle cx="44" cy="14" r="8"/></svg>
-        <div class="proof__inner">
-          <h2 id="proof-title" class="h2 h2--light">Experiência técnica para decisões que precisam de confiança.</h2>
-          <p class="proof__statement">Há <em>17 anos</em> especializada em incentivos à inovação, com <em>+500 empresas</em> atendidas e <em>98,2%</em> de índice histórico de aprovação nos pleitos submetidos pela Grownt.</p>
-
-          <ul class="cases" aria-label="Cases de sucesso">
-            <li class="case">
-              <span class="case__co">Melhoramentos</span>
-              <span class="case__v">R$ 39,6 mi</span>
-              <span class="case__d">captados com Lei do Bem e Finep</span>
-            </li>
-            <li class="case">
-              <span class="case__co">Sabesp</span>
-              <span class="case__v">R$ 17 mi</span>
-              <span class="case__d">em benefício fiscal potencial</span>
-            </li>
-            <li class="case">
-              <span class="case__co">IBMP</span>
-              <span class="case__v">R$ 10 mi+</span>
-              <span class="case__d">em benefício fiscal obtido</span>
-            </li>
-            <li class="case">
-              <span class="case__co">Loccus</span>
-              <span class="case__v">R$ 705 mil</span>
-              <span class="case__d">em benefício fiscal no 1º ciclo</span>
-            </li>
-          </ul>
-
-          <div class="proof__foot">
-            <a class="link link--light" href="https://grownt.tech/cases-de-sucesso" target="_blank" rel="noopener">Ver os cases completos <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            <div class="seals">
-              <img src="assets/selo-iso-27001.webp" alt="Certificação ISO/IEC 27001, segurança da informação" width="300" height="405" loading="lazy">
-              <img src="assets/selo-iso-56001.webp" alt="Certificação ISO 56001, gestão da inovação" width="300" height="410" loading="lazy">
-              <span>Certificada ISO/IEC 27001 e ISO 56001</span>
-            </div>
+        <div class="handoff">
+          <div>
+            <h3 class="h3">O trabalho técnico e documental fica com a Grownt.</h3>
+            <p>Sua equipe participa fornecendo informações e validando os projetos. Nós organizamos o processo para que as atividades de desenvolvimento continuem acontecendo.</p>
           </div>
+          <button class="btn btn--primary" type="button" data-open-modal>
+            <span class="btn__label">Quero saber quanto minha empresa recupera</span>
+            <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
         </div>
       </div>
     </section>
 
-    <!-- FAQ -->
+    <!-- DOBRA 06 · ELEGIBILIDADE -->
+    <section class="sec close" id="elegibilidade" aria-labelledby="elig-title">
+      <div class="close__plate">
+        <div class="close__copy">
+          <h2 id="elig-title" class="h2 h2--light">Sua empresa está no Lucro Real? Seus investimentos em inovação merecem atenção.</h2>
+          <p class="close__lead">A Lei do Bem é destinada a empresas que realizam atividades elegíveis de Pesquisa, Desenvolvimento e Inovação e atendem às condições previstas na legislação.</p>
+          <p class="close__label">Os principais requisitos são:</p>
+          <ul class="checklist" aria-label="Requisitos da Lei do Bem">
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Estar enquadrada no regime de tributação pelo Lucro Real.</li>
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Apurar lucro fiscal e atender às condições tributárias aplicáveis.</li>
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Desenvolver atividades elegíveis de Pesquisa, Desenvolvimento e Inovação.</li>
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Manter regularidade fiscal e cumprir as obrigações legais.</li>
+          </ul>
+        </div>
+        <div class="rare">
+          <p class="rare__k">O incentivo ainda é pouco utilizado no Brasil.</p>
+          <p class="rare__n">1,7%</p>
+          <p class="rare__t">Apenas 1,7% das empresas em Lucro Real do país utilizam a Lei do Bem.</p>
+          <p class="rare__d">Isso significa que uma parcela muito pequena das empresas aproveita um incentivo previsto na legislação para estimular investimentos em inovação.</p>
+          <p class="rare__src">Fonte: Panorama da Inovação, estudo autoral da Grownt.</p>
+          <p class="rare__close">A Grownt analisa sua operação, identifica os investimentos elegíveis e estrutura o caminho para aproveitar o incentivo.</p>
+          <button class="btn btn--primary btn--block" type="button" data-open-modal>
+            <span class="btn__label">Quero saber quanto minha empresa recupera</span>
+            <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOBRA 07 · PERGUNTAS FREQUENTES -->
     <section class="sec faq" id="duvidas" aria-labelledby="faq-title">
       <div class="wrap faq__grid">
-        <h2 id="faq-title" class="h2">Dúvidas antes do diagnóstico</h2>
+        <h2 id="faq-title" class="h2">O que sua empresa precisa saber antes de aproveitar a Lei do Bem?</h2>
         <div class="faq__list">
           <details class="qa">
-            <summary>Minha empresa precisa desenvolver algo inédito no mercado?<span class="qa__i" aria-hidden="true"></span></summary>
-            <p>Não necessariamente. Melhorias tecnológicas podem se enquadrar, desde que cumpram os critérios legais e envolvam desafios técnicos comprováveis.</p>
+            <summary>Minha empresa precisa desenvolver algo muito inovador para se enquadrar?<span class="qa__i" aria-hidden="true"></span></summary>
+            <div class="qa__a">
+              <p>Não. Entre os projetos analisados pela Grownt, apenas 12,5% alcançam alto conteúdo de inovação, enquanto 51% ficam na faixa média.</p>
+              <p>A Lei do Bem também contempla atividades de aprimoramento e desenvolvimento tecnológico, desde que atendam aos critérios legais.</p>
+              <p class="qa__src">Fonte: Panorama da Inovação, estudo autoral da Grownt.</p>
+            </div>
           </details>
           <details class="qa">
-            <summary>Quais empresas podem utilizar os incentivos?<span class="qa__i" aria-hidden="true"></span></summary>
-            <p>A Lei do Bem é voltada a empresas que tributam pelo Lucro Real, realizam PD&amp;I elegível e atendem às exigências fiscais aplicáveis, de qualquer setor ou porte.</p>
+            <summary>Minha empresa é pequena demais para utilizar a Lei do Bem?<span class="qa__i" aria-hidden="true"></span></summary>
+            <div class="qa__a">
+              <p>Provavelmente não. Metade das empresas assessoradas pela Grownt investe menos de R$ 2,3 milhões por ano em PD&amp;I.</p>
+              <p>O volume de investimento, isoladamente, não determina a elegibilidade. O enquadramento depende dos requisitos fiscais e das características dos projetos.</p>
+              <p class="qa__src">Fonte: Panorama da Inovação, estudo autoral da Grownt.</p>
+            </div>
           </details>
           <details class="qa">
-            <summary>Projetos de software e melhorias de processo contam?<span class="qa__i" aria-hidden="true"></span></summary>
-            <p>Podem contar. A elegibilidade depende do conteúdo tecnológico, do esforço de desenvolvimento e das evidências do projeto, e não apenas da categoria.</p>
+            <summary>Minha equipe precisará parar suas atividades para participar do processo?<span class="qa__i" aria-hidden="true"></span></summary>
+            <div class="qa__a">
+              <p>Não. 70% das equipes de PD&amp;I analisadas trabalham em dedicação parcial. Organizar o registro dessas horas e estruturar as evidências é parte do trabalho da Grownt.</p>
+              <p>A equipe continua desenvolvendo suas atividades enquanto nossa consultoria conduz a estruturação documental.</p>
+              <p class="qa__src">Fonte: Panorama da Inovação, estudo autoral da Grownt.</p>
+            </div>
           </details>
           <details class="qa">
-            <summary>Minha equipe terá muito trabalho adicional?<span class="qa__i" aria-hidden="true"></span></summary>
-            <p>A Grownt conduz o mapeamento e a documentação. A equipe colabora validando atividades e informações, sem sair da rotina de desenvolvimento.</p>
+            <summary>Melhorias de processos, desenvolvimento de software e atividades fora da indústria podem ser enquadrados?<span class="qa__i" aria-hidden="true"></span></summary>
+            <div class="qa__a">
+              <p>Sim. A Lei do Bem não se restringe à indústria. O Panorama da Inovação analisou 4.252 empresas beneficiárias em diferentes setores, incluindo indústria, tecnologia, comércio, financeiro e administrativo.</p>
+              <p>O enquadramento depende das atividades de PD&amp;I realizadas e do atendimento aos critérios legais.</p>
+              <p class="qa__src">Fonte: Panorama da Inovação, estudo autoral da Grownt. Dados da Lei do Bem, ano-base 2024.</p>
+            </div>
           </details>
           <details class="qa">
-            <summary>Como saber quanto a empresa pode aproveitar?<span class="qa__i" aria-hidden="true"></span></summary>
-            <p>O potencial é apurado a partir dos projetos elegíveis, dos dispêndios documentados e da situação fiscal da empresa. Não existe um valor universal: é isso que o diagnóstico estima.</p>
+            <summary>Quanto minha empresa pode recuperar?<span class="qa__i" aria-hidden="true"></span></summary>
+            <div class="qa__a">
+              <p>Na carteira de empresas assessoradas pela Grownt, o benefício fiscal médio foi de R$ 1,6 milhão por empresa, com redução média de 32% na carga de IRPJ e CSLL.</p>
+              <p>O resultado individual depende dos investimentos elegíveis, da documentação e das condições tributárias da empresa.</p>
+              <p>A Grownt realiza o diagnóstico para identificar os valores aplicáveis ao seu cenário.</p>
+              <p class="qa__src">Fonte: Resultados da carteira Grownt, ano-base 2024.</p>
+            </div>
           </details>
         </div>
       </div>
     </section>
 
     <!-- FECHAMENTO -->
-    <section class="sec close" aria-labelledby="close-title">
-      <div class="close__plate">
-        <div class="close__copy">
-          <h2 id="close-title" class="h2 h2--light">Sua empresa pode se beneficiar da Lei do Bem?</h2>
-          <p class="close__lead">O diagnóstico sem custo verifica o enquadramento dos seus projetos e estima o potencial de incentivo. O aproveitamento de IRPJ e CSLL depende das condições fiscais de cada exercício.</p>
-          <a class="btn btn--light" href="#diagnostico" data-focus-form>
-            <span class="btn__label">Avaliar potencial de incentivo</span>
-            <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-        </div>
-        <ul class="checklist" aria-label="Requisitos da Lei do Bem">
-          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Tributação pelo Lucro Real</li>
-          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Lucro fiscal no período</li>
-          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Regularidade fiscal (CND ou CPD-EN)</li>
-          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Atividades de PD&amp;I com risco tecnológico</li>
-        </ul>
+    <section class="sec final" aria-labelledby="final-title">
+      <div class="final__plate">
+        <svg class="mark mark--final" viewBox="0 0 100 100" aria-hidden="true"><path class="mark__ring" d="M58.3 19.8A35 35 0 1 1 16.1 51"/><circle cx="27" cy="27" r="8"/><circle cx="44" cy="14" r="8"/></svg>
+        <h2 id="final-title" class="h2 h2--light">Sua empresa investe em inovação. Está na hora de avaliar o que pode recuperar.</h2>
+        <p class="final__lead">Mais de 600 empresas já foram atendidas pela Grownt. Nossa equipe está preparada para analisar seus investimentos e estruturar o processo de aproveitamento da Lei do Bem.</p>
+        <button class="btn btn--primary" type="button" data-open-modal>
+          <span class="btn__label">Quero saber quanto minha empresa recupera</span>
+          <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
       </div>
     </section>
   </main>
@@ -329,11 +413,66 @@
     </div>
   </footer>
 
+  <!-- FORMULÁRIO EM POP-UP -->
+  <div class="modal" data-modal hidden>
+    <div class="modal__scrim" data-close-modal></div>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal__x" type="button" data-close-modal aria-label="Fechar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div data-form-view>
+        <h2 id="modal-title" class="formcard__title">Descubra quanto sua empresa pode recuperar com a Lei do Bem.</h2>
+        <p class="formcard__sub">Sua empresa já investe em desenvolvimento de produtos, processos e tecnologias. A Grownt ajuda a identificar os investimentos elegíveis e estruturar o aproveitamento dos incentivos fiscais.</p>
+        <p class="formcard__sub formcard__sub--strong">Preencha seus dados e converse com um especialista.</p>
+        <form class="form" data-lead-form="popup" novalidate>
+          <div class="form__grid">
+            <div class="field field--full">
+              <label for="pop-nome">Nome</label>
+              <input id="pop-nome" name="nome" type="text" autocomplete="name" required placeholder="Seu nome">
+              <p class="field__err" data-err="nome" hidden></p>
+            </div>
+            <div class="field">
+              <label for="pop-empresa">Empresa</label>
+              <input id="pop-empresa" name="empresa" type="text" autocomplete="organization" required placeholder="Nome da empresa">
+              <p class="field__err" data-err="empresa" hidden></p>
+            </div>
+            <div class="field">
+              <label for="pop-cnpj">CNPJ</label>
+              <input id="pop-cnpj" name="cnpj" type="text" inputmode="numeric" autocomplete="off" required placeholder="00.000.000/0000-00">
+              <p class="field__err" data-err="cnpj" hidden></p>
+            </div>
+            <div class="field">
+              <label for="pop-email">E-mail corporativo</label>
+              <input id="pop-email" name="email" type="email" autocomplete="email" inputmode="email" required placeholder="voce@empresa.com.br">
+              <p class="field__err" data-err="email" hidden></p>
+            </div>
+            <div class="field">
+              <label for="pop-tel">Telefone / WhatsApp</label>
+              <input id="pop-tel" name="telefone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="(00) 00000-0000">
+              <p class="field__err" data-err="telefone" hidden></p>
+            </div>
+          </div>
+          <div class="hp" aria-hidden="true"><label>Não preencha <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button class="btn btn--primary btn--block" type="submit">
+            <span class="btn__label">Quero saber quanto minha empresa recupera</span>
+            <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <p class="form__micro">Ao enviar, você concorda com a <a href="https://grownt.tech/politica-de-privacidade" target="_blank" rel="noopener">Política de Privacidade</a>.</p>
+          <p class="form__status" role="alert" hidden></p>
+        </form>
+      </div>
+      <div class="formcard__done" data-form-done hidden>
+        <svg class="mark mark--done" viewBox="0 0 100 100" aria-hidden="true"><path class="mark__ring" d="M58.3 19.8A35 35 0 1 1 16.1 51"/><circle cx="27" cy="27" r="8"/><circle cx="44" cy="14" r="8"/></svg>
+        <h2 class="formcard__title" tabindex="-1">Recebemos seus dados</h2>
+        <p class="formcard__sub">Um especialista da Grownt vai entrar em contato para avaliar o cenário da sua empresa.</p>
+      </div>
+    </div>
+  </div>
+
   <div class="dock" data-dock aria-hidden="true">
-    <a class="btn btn--primary btn--block" href="#diagnostico" data-focus-form tabindex="-1">
-      <span class="btn__label">Avaliar potencial de incentivo</span>
-      <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-    </a>
+    <button class="btn btn--primary btn--block" type="button" data-open-modal tabindex="-1">
+      <span class="btn__label">Quero saber quanto minha empresa recupera</span>
+    </button>
   </div>
 
   <script src="assets/form-config.js"></script>

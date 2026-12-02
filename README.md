@@ -9,16 +9,18 @@ Site estático: não precisa instalar nada nem rodar build.
 |---|---|
 | `index.html` | A página inteira (textos, seções, formulário) |
 | `assets/styles.css` | Visual (cores, fontes, espaçamentos) |
-| `assets/main.js` | Comportamento (seletor PD&I/Fiscal, validação e envio do formulário) |
+| `assets/main.js` | Comportamento (pop-up, máscaras de CNPJ e telefone, validação e envio dos formulários) |
 | `assets/form-config.js` | **Onde conectar o formulário** (HubSpot ou webhook) |
-| `assets/*.webp, *.png` | Imagens e selos, todos vindos de grownt.tech |
+| `assets/*.webp, *.png` | Imagens, todas vindas de grownt.tech |
+| `entrega-lovable/` | **Versão em arquivo único para o Lovable** (ver `LEIA-ME.md` dentro da pasta) |
+| `scripts/gerar-lovable.py` | Gera o arquivo único: `python3 scripts/gerar-lovable.py` |
 
 ## Conectar o formulário (obrigatório antes de rodar mídia)
 
 Abra `assets/form-config.js` e troque `provider: "none"` por:
 
-- **HubSpot:** `provider: "hubspot"` e preencha `portalId` e `formId`. No HubSpot, o formulário precisa ter os campos com os nomes internos listados em `fields` (ajuste os nomes se forem outros, por exemplo `regime_tributario`).
-- **Webhook (Zapier, Make, RD via integração, n8n):** `provider: "webhook"` e cole a URL em `webhookUrl`. Chega um JSON com nome, email, empresa, cargo, regime, telefone, UTMs, gclid e página.
+- **HubSpot:** `provider: "hubspot"` e preencha `portalId` e `formId`. No HubSpot, o formulário precisa ter os campos com os nomes internos listados em `fields` (ajuste os nomes se forem outros, por exemplo `cnpj`).
+- **Webhook (Zapier, Make, RD via integração, n8n):** `provider: "webhook"` e cole a URL em `webhookUrl`. Chega um JSON com nome, empresa, cnpj, email, telefone, formulário de origem (hero ou popup), UTMs, gclid e página.
 
 Com `"none"` o formulário mostra a mensagem de sucesso mas **não envia nada**.
 
@@ -33,3 +35,7 @@ Salve o arquivo e suba de novo. Não é preciso mexer no CSS para trocar texto.
 ## Publicação
 
 Publicado na Vercel como site estático (sem build). Qualquer hospedagem que sirva arquivos HTML funciona.
+
+## Versão Lovable
+
+Depois de mudar `index.html` ou `assets/`, rode `python3 scripts/gerar-lovable.py` para atualizar `entrega-lovable/grownt-lei-do-bem.html`.
